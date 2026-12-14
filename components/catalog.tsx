@@ -197,6 +197,13 @@ const products: Product[] = [
     telas: "Velvet, Lino importado o Cuero sintético Premium",
     madera: "Estructura reforzada en madera maciza seleccionada",
     medidas: "Fabricación a la medida de tu espacio",
+    variants: [
+      {
+        label: "Sala Ferrini · Color Blanco",
+        img: "/sala-ferriny-bln.jpeg",
+        puestos: "4 a 5 puestos",
+      },
+    ],
   },
   {
     name: "Comedor Playero",
@@ -256,6 +263,42 @@ const products: Product[] = [
     telas: "Antifluido o Pet Friendly",
     madera: "Estructura en madera de Roble seco inmunizado con comedor marmolizado",
     medidas: "Mesa: base redonda de 1.60m x 0.90m · Altura estándar",
+  },
+  {
+    name: "Sala Elite",
+    type: "Sala",
+    price: "Cotización a medida",
+    img: "/Sala-Elite.jpeg",
+    description:
+      "La sala que atrae la atención de tu casa , ideal para salas principales, estudios o apartamentos.",
+    puestos: "3 puestos",
+    telas: "Antifluido, amigable con las mascotas o Microfibra suave",
+    madera: "Estructura en madera de pino/roble inmunizado",
+    medidas: "Fabricación a la medida de tu espacio",
+  },
+  {
+    name: "Sala Milenium",
+    type: "Sala",
+    price: "Cotización a medida",
+    img: "/Sala-milenium.jpeg",
+    description:
+      "El formato L de la Sala Milenium es excelente para aprovechar el espacio de tu hogar, cuenta con un diseño detallado y exclusivo que hacen resaltar tu sala.",
+    puestos: "4 puestos",
+    telas: "Antifluido, amigable con las mascotas o Microfibra suave",
+    madera: "Estructura en madera de pino/roble inmunizado",
+    medidas: "Fabricación a la medida de tu espacio",
+  },
+  {
+    name: "Sala Manchester",
+    type: "Sala",
+    price: "Cotización a medida",
+    img: "/Sala-Manchester.jpeg",
+    description:
+      "El destacable diseño y costuras verticales hacen resaltar la figura de un hogar elegante, la sala Manchester no solo es comoda, también esta hecha para dejar una prescencia dentro de su recidencia .",
+    puestos: "4 puestos",
+    telas: "Antifluido, amigable con las mascotas o Microfibra suave",
+    madera: "Estructura en madera de pino/roble inmunizado",
+    medidas: "Fabricación a la medida de tu espacio",
   },
 ]
 
