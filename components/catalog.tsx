@@ -113,6 +113,18 @@ const products: Product[] = [
     telas: "A elección (Linos, Velvet, Antifluidos)",
     madera: "Base de soporte reforzada",
     medidas: "Fabricación a la medida de tu espacio",
+    variants: [
+      {
+        label: "Carlota en Espuma",
+        img: "/carlota-espuma.jpeg",
+        puestos: "4 a 5 personas",
+      },
+      {
+        label: "Carlota en Espuma · Brazo Nudo",
+        img: "/Espuma-Nudo.jpeg",
+        puestos: "4 a 5 personas",
+      },
+    ],
   },
   {
     name: "Sala Francesa",
