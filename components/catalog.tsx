@@ -319,12 +319,12 @@ const products: Product[] = [
     variants: [
       {
         label: "Carlota en Fibra · Brazo Capitoneado ",
-        img: "/sala-ferrini.jpeg",
+        img: "/Carlota-capitoneada.jpeg",
         puestos: "4 a 5 personas",
       },
       {
         label: "Carlota en Fibra",
-        img: "/sala-ferriny-bln.jpeg",
+        img: "/Carlota-Fibra.jpeg",
         puestos: "4 a 5 personas",
       },
     ],
