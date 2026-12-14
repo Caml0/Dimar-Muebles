@@ -316,6 +316,18 @@ const products: Product[] = [
     telas: "Antifluido, amigable con las mascotas o Microfibra suave",
     madera: "Estructura en madera de pino/roble inmunizado",
     medidas: "Fabricación a la medida de tu espacio",
+    variants: [
+      {
+        label: "Carlota en Fibra · Brazo Capitoneado ",
+        img: "/sala-ferrini.jpeg",
+        puestos: "4 a 5 personas",
+      },
+      {
+        label: "Carlota en Fibra",
+        img: "/sala-ferriny-bln.jpeg",
+        puestos: "4 a 5 personas",
+      },
+    ],
   },
 ]
 
