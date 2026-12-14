@@ -305,6 +305,18 @@ const products: Product[] = [
     madera: "Estructura en madera de pino/roble inmunizado",
     medidas: "Fabricación a la medida de tu espacio",
   },
+  {
+    name: "Carlota en Fibra",
+    type: "Sala",
+    price: "Cotización a medida",
+    img: "/Carlota-Fibra.jpeg",
+    description:
+      "Luce en cualquier casa o apartamento, tiene un diseño que la hace única, con unos acabados especializados para tu comodidad.",
+    puestos: "4 puestos",
+    telas: "Antifluido, amigable con las mascotas o Microfibra suave",
+    madera: "Estructura en madera de pino/roble inmunizado",
+    medidas: "Fabricación a la medida de tu espacio",
+  },
 ]
 
 export function Catalog() {
