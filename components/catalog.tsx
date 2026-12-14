@@ -199,6 +199,11 @@ const products: Product[] = [
     medidas: "Fabricación a la medida de tu espacio",
     variants: [
       {
+        label: "Sala Ferrini · Color Negro",
+        img: "/sala-ferrini.jpeg",
+        puestos: "4 a 5 puestos",
+      },
+      {
         label: "Sala Ferrini · Color Blanco",
         img: "/sala-ferriny-bln.jpeg",
         puestos: "4 a 5 puestos",
