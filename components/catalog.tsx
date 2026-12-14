@@ -271,7 +271,7 @@ const products: Product[] = [
   },
   {
     name: "Sala Elite",
-    type: "Sala",
+    type: "Salas",
     price: "Cotización a medida",
     img: "/Sala-Elite.jpeg",
     description:
@@ -283,7 +283,7 @@ const products: Product[] = [
   },
   {
     name: "Sala Milenium",
-    type: "Sala",
+    type: "Salas",
     price: "Cotización a medida",
     img: "/Sala-milenium.jpeg",
     description:
@@ -295,7 +295,7 @@ const products: Product[] = [
   },
   {
     name: "Sala Manchester",
-    type: "Sala",
+    type: "Salas",
     price: "Cotización a medida",
     img: "/Sala-Manchester.jpeg",
     description:
@@ -307,7 +307,7 @@ const products: Product[] = [
   },
   {
     name: "Carlota en Fibra",
-    type: "Sala",
+    type: "Salas",
     price: "Cotización a medida",
     img: "/Carlota-Fibra.jpeg",
     description:
